@@ -1,0 +1,66 @@
+/* Zera margens e paddings padrões */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+}
+
+/* Seção geral */
+.faq-section {
+  display: flex;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #0C3B4D;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+}
+
+/* Lado esquerdo - imagem */
+.faq-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: 350px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+/* Lado direito - conteúdo */
+.faq-content {
+  padding: 30px;
+  flex: 1;
+}
+
+/* Título */
+.faq-content h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Cada item de pergunta */
+.faq-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ffffff66;
+  padding-bottom: 10px;
+}
+
+/* Ícone de "+" */
+.faq-item .icon {
+  font-size: 24px;
+  margin-right: 15px;
+  color: white;
+}
+
+/* Texto da pergunta */
+.faq-item p {
+  font-size: 16px;
+}
